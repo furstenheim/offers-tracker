@@ -1,1 +1,1 @@
-It's a national holiday in Spain! <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"><b>🎉</b></i>  
+<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F93A3.png')"><b>📣</b></i>AI meets Cloud: our friends at AstroKube are looking for an AI Cloud Engineer to build AI agents and automate the way cloud platforms are designed, deployed and operated.  
